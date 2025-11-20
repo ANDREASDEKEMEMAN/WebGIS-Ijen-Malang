@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGIS Ijen Malang</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="nav-logo">
+        <img src="images/logo.png" alt="Logo Asia">
+        <span>WebGIS Ijen Malang</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#deskripsi">Deskripsi</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#pembuat">Pembuat</a></li>
+    </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+    <h1>Peta Tematik Ijen Malang</h1>
+    <p>Rumah Kolonial • Gereja • Museum • Batas Kelurahan Oro-oro Dowo</p>
+    <a href="peta.html" class="btn">Lihat Peta</a>
+</section>
+
+<!-- ================= DESKRIPSI ================= -->
+<section id="deskripsi" class="section">
+    <h2>Deskripsi WebGIS</h2>
+    <p>
+        WebGIS ini menampilkan informasi tematik kawasan Ijen Malang, meliputi Rumah Kolonial,
+        Gereja, Museum, dan Batas Kelurahan Oro-oro Dowo. Sistem ini dibuat untuk membantu
+        masyarakat dan peneliti memahami persebaran objek bersejarah di kawasan Ijen.
+    </p>
+</section>
+
+<!-- ================= GALERI ================= -->
+<section id="galeri" class="section">
+    <h2>Galeri Lokasi</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="images/foto-ijen.PNG" onclick="openModal(this.src)">
+            <p>Foto Kawasan Ijen Malang</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/gereja-ijen.PNG" onclick="openModal(this.src)">
+            <p>Gereja Ijen Malang</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/museum-ijen.PNG" onclick="openModal(this.src)">
+            <p>Museum di Kawasan Ijen</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/rumah-kolonial.PNG" onclick="openModal(this.src)">
+            <p>Rumah Kolonial Kawasan Ijen</p>
+        </div>
+
+        <!-- FOTO TAMBAHAN PERMINTAAN ANDA -->
+        <div class="gallery-item">
+            <img src="images/oro_dowo.png" onclick="openModal(this.src)">
+            <p>Batas Kelurahan Oro-oro Dowo</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= DATA PEMBUAT ================= -->
+<section id="pembuat" class="section">
+    <h2>Data Pembuat Peta</h2>
+
+    <div class="card">
+        <img src="images/logo.png" class="logo-pembuat">
+
+        <p><strong>Nama:</strong> ANDREAS DEKE MEMAN</p>
+        <p><strong>NIM:</strong> 232201349</p>
+        <p><strong>Program Studi:</strong> TEKNIK INFORMATIKA</p>
+        <p><strong>Email:</strong> utandrei5@gmail.com</p>
+        <p><strong>Kontak:</strong> 08122033491</p>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2025 WebGIS Ijen Malang | Dibuat untuk Keperluan Tugas WebGIS</p>
+</footer>
+
+<!-- ================= MODAL VIEWER ================= -->
+<div id="modal" class="modal" onclick="closeModal()">
+    <span class="close">&times;</span>
+    <img id="modal-img" class="modal-content">
+</div>
+
+<script>
+function openModal(src) {
+    document.getElementById("modal").style.display = "block";
+    document.getElementById("modal-img").src = src;
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>

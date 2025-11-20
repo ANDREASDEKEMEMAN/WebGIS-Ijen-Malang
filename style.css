@@ -1,0 +1,171 @@
+/* ================== RESET ================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================== NAVBAR ================== */
+.navbar {
+    background: #0047b3;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-logo img {
+    width: 45px;
+}
+
+.nav-logo span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: yellow;
+}
+
+/* ================== HERO ================== */
+.hero {
+    height: 400px;
+    background: linear-gradient(to bottom, #005bea, #003e99);
+    color: white;
+    padding-top: 150px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 900;
+    color: yellow;
+    text-shadow: 3px 3px 0px #003e99;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 28px;
+    background: white;
+    color: #005bea;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ================== SECTION ================== */
+.section {
+    padding: 60px 60px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 28px;
+    color: #0047b3;
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+/* ================== GALERI ================== */
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.gallery-item {
+    background: white;
+    width: 240px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+/* ================== CARD PEMBUAT ================== */
+.card {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.25);
+}
+
+.logo-pembuat {
+    width: 120px;
+    display: block;
+    margin: auto;
+}
+
+/* ================== MODAL ================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    text-align: center;
+}
+
+.modal-content {
+    margin-top: 60px;
+    width: 60%;
+    border-radius: 10px;
+}
+
+.close {
+    font-size: 45px;
+    color: white;
+    position: absolute;
+    top: 15px;
+    right: 30px;
+    cursor: pointer;
+}
+
+/* ================== FOOTER ================== */
+footer {
+    background: #003e99;
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
